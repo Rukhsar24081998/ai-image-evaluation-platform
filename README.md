@@ -291,5 +291,7 @@ MIT License
 
 **Rukhsar Khan**
 
-- GitHub: *(Add repository link)*
-- LinkedIn: *(Add LinkedIn profile link)*
+Aspiring Product Manager | AI Product Builder
+
+- **GitHub:** [https://github.com/Rukhsar24081998](https://github.com/Rukhsar24081998)
+- **LinkedIn:** [https://www.linkedin.com/in/rukhsar-khan-1a8382120/](https://www.linkedin.com/in/rukhsar-khan-1a8382120/)

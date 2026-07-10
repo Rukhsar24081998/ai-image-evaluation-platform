@@ -257,15 +257,15 @@ npm run start
 
 ### Dashboard
 
-*(Add dashboard screenshot)*
+![Dashboard](docs/screenshots/dashboard.png)
 
 ### Evaluation Page
 
-*(Add evaluation screenshot)*
+![Participant Evaluation](docs/screenshots/evaluation.png)
 
 ### Leaderboard
 
-*(Add leaderboard screenshot)*
+![Leaderboard](docs/screenshots/leaderboard.png)
 
 ---
 
